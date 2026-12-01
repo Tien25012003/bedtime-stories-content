@@ -212,7 +212,7 @@
       "y": 20
      },
      "hint": "Tap the brightest star",
-     "appearAtMs": 14863,
+     "appearAtMs": 14288,
      "waitForTap": true,
      "sfx": "sparkle",
      "onTap": [
@@ -280,5 +280,5 @@
    }
   }
  ],
- "version": "4e21879a31"
+ "version": "411f7a886b"
 }
