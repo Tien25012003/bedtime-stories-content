@@ -218,7 +218,7 @@
       "y": 20
      },
      "hint": "Chạm vào ngôi sao sáng nhất",
-     "appearAtMs": 13875,
+     "appearAtMs": 14450,
      "waitForTap": true,
      "sfx": "sparkle",
      "onTap": [
