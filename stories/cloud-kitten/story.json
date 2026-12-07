@@ -41,18 +41,18 @@
     "#FFE0C2"
    ],
    "motion": "zoom-in",
-   "durationMs": 11345,
+   "durationMs": 11645,
    "cues": [
     {
      "atMs": 300,
      "text": "Ở một ngôi nhà nhỏ, có cô mèo con tên là Mây."
     },
     {
-     "atMs": 3729,
+     "atMs": 4029,
      "text": "Đêm nay, Mây cứ thao thức mãi, chẳng ngủ được."
     },
     {
-     "atMs": 7204,
+     "atMs": 7504,
      "text": "“Giấc ngủ của mình đi đâu mất rồi?” Mây thắc mắc.",
      "speaker": "may"
     }
@@ -115,7 +115,7 @@
     "#FFF1B8"
    ],
    "motion": "zoom-in",
-   "durationMs": 15360,
+   "durationMs": 15560,
    "cues": [
     {
      "atMs": 300,
@@ -139,7 +139,7 @@
       "y": 17
      },
      "hint": "Chạm vào bạn Đom Đóm sáng nhất",
-     "appearAtMs": 12260,
+     "appearAtMs": 12460,
      "waitForTap": true,
      "sfx": "sparkle",
      "onTap": [
@@ -169,7 +169,7 @@
     "#FFD6E8"
    ],
    "motion": "pan-left",
-   "durationMs": 12148,
+   "durationMs": 12348,
    "cues": [
     {
      "atMs": 300,
@@ -194,7 +194,7 @@
       "y": 14
      },
      "hint": "Chạm vào đám mây hình chiếc gối",
-     "appearAtMs": 9048,
+     "appearAtMs": 9248,
      "waitForTap": true,
      "sfx": "pop",
      "onTap": [
@@ -224,23 +224,23 @@
     "#F9C2DF"
    ],
    "motion": "zoom-out",
-   "durationMs": 10142,
+   "durationMs": 11242,
    "cues": [
     {
      "atMs": 300,
      "text": "Mây trở về chiếc giỏ nhỏ ấm áp của mình."
     },
     {
-     "atMs": 3071,
+     "atMs": 3371,
      "text": "Hóa ra giấc ngủ đang đợi Mây ngay trong chiếc chăn mềm."
     },
     {
-     "atMs": 6201,
+     "atMs": 7301,
      "text": "Chúc bé ngủ thật ngon, như mèo con Mây nhé."
     }
    ],
    "timeline": []
   }
  ],
- "version": "6a1f41ba03"
+ "version": "8e4abb266f"
 }

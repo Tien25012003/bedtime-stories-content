@@ -41,18 +41,18 @@
     "#FFF0C2"
    ],
    "motion": "zoom-in",
-   "durationMs": 12109,
+   "durationMs": 14009,
    "cues": [
     {
      "atMs": 300,
      "text": "Bên bờ ao, có chú vịt con tên là Vịt Vàng."
     },
     {
-     "atMs": 3595,
+     "atMs": 3995,
      "text": "Trời tối rồi, mặt ao đen thẫm, Vịt Vàng thấy sợ."
     },
     {
-     "atMs": 7454,
+     "atMs": 8454,
      "text": "“Tối quá, mình không dám xuống nước đâu,” Vịt Vàng nói.",
      "speaker": "vang"
     }
@@ -82,19 +82,19 @@
     "#FFE9C2"
    ],
    "motion": "pan-right",
-   "durationMs": 11040,
+   "durationMs": 12840,
    "cues": [
     {
      "atMs": 300,
      "text": "Bỗng chị Trăng nhô lên, tròn và sáng dịu."
     },
     {
-     "atMs": 3482,
+     "atMs": 4382,
      "text": "“Đừng sợ nhé, chị sẽ soi đường cho em,” chị Trăng nói.",
      "speaker": "trang"
     },
     {
-     "atMs": 7398,
+     "atMs": 8598,
      "text": "Mặt ao lấp lánh như trải một tấm thảm bạc."
     }
    ],
@@ -114,18 +114,18 @@
     "#FFF1D6"
    ],
    "motion": "zoom-in",
-   "durationMs": 11577,
+   "durationMs": 13777,
    "cues": [
     {
      "atMs": 300,
      "text": "Vịt Vàng khẽ bơi ra giữa vầng sáng của chị Trăng."
     },
     {
-     "atMs": 3371,
+     "atMs": 4371,
      "text": "Các bạn Cá Nhỏ ngoi lên chào Vịt Vàng."
     },
     {
-     "atMs": 5923,
+     "atMs": 7323,
      "text": "Bé ơi, chạm vào bạn Cá Nhỏ đang nhảy nhé!"
     }
    ],
@@ -138,7 +138,7 @@
       "y": 42
      },
      "hint": "Chạm vào bạn Cá Nhỏ đang nhảy",
-     "appearAtMs": 8477,
+     "appearAtMs": 10677,
      "waitForTap": true,
      "sfx": "pop",
      "onTap": [
@@ -168,18 +168,18 @@
     "#FFE0EC"
    ],
    "motion": "pan-left",
-   "durationMs": 11564,
+   "durationMs": 11964,
    "cues": [
     {
      "atMs": 300,
      "text": "Vịt Vàng và các bạn chơi trò vẽ vòng tròn trên mặt nước."
     },
     {
-     "atMs": 3595,
+     "atMs": 3995,
      "text": "Một bông sen hé nở dưới ánh trăng thơm ngát."
     },
     {
-     "atMs": 6365,
+     "atMs": 6765,
      "text": "Bé ơi, chạm vào bông sen nhé!"
     }
    ],
@@ -192,7 +192,7 @@
       "y": 15
      },
      "hint": "Chạm vào bông sen",
-     "appearAtMs": 8464,
+     "appearAtMs": 8864,
      "waitForTap": true,
      "sfx": "sparkle",
      "onTap": [
@@ -222,7 +222,7 @@
     "#F9DCC2"
    ],
    "motion": "zoom-out",
-   "durationMs": 10786,
+   "durationMs": 11386,
    "cues": [
     {
      "atMs": 300,
@@ -234,12 +234,12 @@
      "speaker": "vang"
     },
     {
-     "atMs": 6708,
+     "atMs": 7308,
      "text": "Chúc bé ngủ ngon, có chị Trăng thức canh cho bé nhé."
     }
    ],
    "timeline": []
   }
  ],
- "version": "d057382f98"
+ "version": "bef8458654"
 }
