@@ -36,25 +36,25 @@
     "#FFE0F0"
    ],
    "motion": "zoom-in",
-   "durationMs": 12162,
+   "durationMs": 14142,
    "cues": [
     {
      "atMs": 300,
      "text": "Spring had come, and the meadow was full of tulips."
     },
     {
-     "atMs": 3900,
+     "atMs": 4486,
      "text": "Little Lamb grabbed her little basket and ran outside."
     },
     {
-     "atMs": 7518,
+     "atMs": 8694,
      "text": "“Today is the Easter egg hunt!” Little Lamb cheered.",
      "speaker": "cuu"
     }
    ],
    "timeline": [
     {
-     "atMs": 328,
+     "atMs": 382,
      "type": "sparkle",
      "at": {
       "x": 50,
@@ -77,19 +77,19 @@
     "#FFF4C0"
    ],
    "motion": "pan-right",
-   "durationMs": 11043,
+   "durationMs": 12840,
    "cues": [
     {
      "atMs": 300,
      "text": "Baby Chick came running over, wanting to hunt for eggs too."
     },
     {
-     "atMs": 3845,
+     "atMs": 4422,
      "text": "“Can I come with you?” asked Baby Chick.",
      "speaker": "ga"
     },
     {
-     "atMs": 6842,
+     "atMs": 7907,
      "text": "The two friends held hands and searched the whole meadow."
     }
    ],
@@ -109,18 +109,18 @@
     "#FFD8E0"
    ],
    "motion": "zoom-in",
-   "durationMs": 11690,
+   "durationMs": 13951,
    "cues": [
     {
      "atMs": 300,
      "text": "Look, a blue egg was hiding among the tulips!"
     },
     {
-     "atMs": 3488,
+     "atMs": 4007,
      "text": "It was painted with white stripes, oh so pretty."
     },
     {
-     "atMs": 6896,
+     "atMs": 7970,
      "text": "Little one, tap the blue egg!"
     }
    ],
@@ -133,7 +133,7 @@
       "y": 52
      },
      "hint": "Tap the blue egg",
-     "appearAtMs": 8590,
+     "appearAtMs": 10851,
      "waitForTap": true,
      "sfx": "sparkle",
      "onTap": [
@@ -163,19 +163,19 @@
     "#E8F4D8"
    ],
    "motion": "pan-left",
-   "durationMs": 12436,
+   "durationMs": 14588,
    "cues": [
     {
      "atMs": 300,
      "text": "Little Lamb’s basket was full of eggs, but Baby Chick had only one."
     },
     {
-     "atMs": 5042,
+     "atMs": 5814,
      "text": "“Let’s share mine,” said Little Lamb.",
      "speaker": "cuu"
     },
     {
-     "atMs": 7471,
+     "atMs": 8638,
      "text": "Little one, tap the pink egg!"
     }
    ],
@@ -188,7 +188,7 @@
       "y": 63
      },
      "hint": "Tap the pink egg",
-     "appearAtMs": 9336,
+     "appearAtMs": 11488,
      "waitForTap": true,
      "sfx": "pop",
      "onTap": [
@@ -218,18 +218,18 @@
     "#E0D8F0"
    ],
    "motion": "zoom-out",
-   "durationMs": 12207,
+   "durationMs": 14195,
    "cues": [
     {
      "atMs": 300,
      "text": "Tired from playing, the two friends rested under the apple tree."
     },
     {
-     "atMs": 4342,
+     "atMs": 5000,
      "text": "Sharing with a friend made Little Lamb feel warm inside."
     },
     {
-     "atMs": 8026,
+     "atMs": 9284,
      "text": "Good night, little one, and dream of the spring meadow."
     }
    ],
@@ -242,5 +242,5 @@
    }
   }
  ],
- "version": "5c06baae8c"
+ "version": "6ec3e71b57"
 }

@@ -126,8 +126,8 @@
     {
      "id": "tap-3",
      "hotspot": {
-      "x": 32,
-      "y": 23
+      "x": 50,
+      "y": 30
      },
      "hint": "Chạm vào viên kẹo dẻo",
      "appearAtMs": 8965,
@@ -138,8 +138,8 @@
        "atMs": 0,
        "type": "sparkle",
        "at": {
-        "x": 32,
-        "y": 23
+        "x": 50,
+        "y": 30
        }
       }
      ]
@@ -227,5 +227,5 @@
    "timeline": []
   }
  ],
- "version": "03656b7329"
+ "version": "51a50668dc"
 }

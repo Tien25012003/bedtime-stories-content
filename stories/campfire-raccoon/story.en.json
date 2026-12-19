@@ -129,8 +129,8 @@
     {
      "id": "tap-3",
      "hotspot": {
-      "x": 32,
-      "y": 23
+      "x": 50,
+      "y": 30
      },
      "hint": "Tap the marshmallow",
      "appearAtMs": 10884,
@@ -141,8 +141,8 @@
        "atMs": 0,
        "type": "sparkle",
        "at": {
-        "x": 32,
-        "y": 23
+        "x": 50,
+        "y": 30
        }
       }
      ]
@@ -242,5 +242,5 @@
    }
   }
  ],
- "version": "c0c1247654"
+ "version": "6817628959"
 }
